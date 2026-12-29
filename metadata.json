@@ -1,0 +1,6 @@
+{
+  "name": "First Signs Guide",
+  "description": "A calm parent-facing guide in English, Tamil, and Hindi on early developmental signs, personal notes for a doctor visit, and links to the official M-CHAT-R checklist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
